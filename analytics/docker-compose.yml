@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  hive-metastore:
+    image: apache/hive:4.0.0
+    container_name: hive-metastore
+    env_file: .env
+    environment:
+      SERVICE_NAME: metastore
+      HIVE_CUSTOM_CONF_DIR: /hive-conf
+      METASTORE_DB: /tmp/metastore_db
+    ports:
+      - "9083:9083"
+    volumes:
+      - ./hive/conf:/hive-conf
+
+  trino:
+    image: trinodb/trino:435
+    container_name: trino
+    env_file: .env
+    depends_on:
+      - hive-metastore
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./trino/etc:/etc/trino

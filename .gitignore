@@ -28,3 +28,13 @@ build/
 
 # images
 .png
+
+# Runtime data / databases / logs
+data/*.db
+data/signal_state.json
+logs/
+
+# Pycache in subdirs
+tracker/__pycache__/
+alerts/__pycache__/
+analytics/__pycache__/

@@ -1,0 +1,142 @@
+{
+  "AVGO": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "BIL": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "GOOGL": {
+    "sector": "Communication Services",
+    "cached_at": "2026-03-19"
+  },
+  "INDA": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "IONQ": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "JPM": {
+    "sector": "Financial Services",
+    "cached_at": "2026-03-19"
+  },
+  "MRVL": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "NVDA": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "PLTR": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "QUBT": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "SCHD": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "TSLA": {
+    "sector": "Consumer Cyclical",
+    "cached_at": "2026-03-19"
+  },
+  "TSM": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "UBER": {
+    "sector": "Technology",
+    "cached_at": "2026-03-19"
+  },
+  "VWO": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "A200250": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "A379800": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "A379810": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "A453870": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-19"
+  },
+  "AAPL": {
+    "sector": "Technology",
+    "cached_at": "2026-03-25"
+  },
+  "AMZN": {
+    "sector": "Consumer Cyclical",
+    "cached_at": "2026-03-25"
+  },
+  "BITO": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "CPNG": {
+    "sector": "Consumer Cyclical",
+    "cached_at": "2026-03-25"
+  },
+  "GLDM": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "IAGG": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "IVV": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "JEPQ": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "META": {
+    "sector": "Communication Services",
+    "cached_at": "2026-03-25"
+  },
+  "MSFT": {
+    "sector": "Technology",
+    "cached_at": "2026-03-25"
+  },
+  "ORCL": {
+    "sector": "Technology",
+    "cached_at": "2026-03-25"
+  },
+  "QQQ": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "QTUM": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "SMH": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  },
+  "SNOW": {
+    "sector": "Technology",
+    "cached_at": "2026-03-25"
+  },
+  "TLT": {
+    "sector": "Unknown",
+    "cached_at": "2026-03-25"
+  }
+}

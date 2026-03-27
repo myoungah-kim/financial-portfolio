@@ -1,0 +1,27 @@
+# ── Display settings ─────────────────────────────────────────────────────────
+display:
+  # Number of decimal places for currency values in the table
+  price_decimals: 2
+  # How many of the top holdings to show in the allocation pie chart
+  # (the rest are grouped into "Other")
+  pie_top_n: 10
+
+# ── Sector cache ──────────────────────────────────────────────────────────────
+sector:
+  # How many days before a cached sector lookup is considered stale and re-fetched
+  cache_ttl_days: 30
+
+# ── Known Korean ticker → sector mapping ─────────────────────────────────────
+# yfinance often can't resolve sectors for Korean (.KS) tickers.
+# Add manual overrides here: "ticker.KS": "Sector Name"
+korean_sectors:
+  "005930.KS": "Technology"      # 삼성전자
+  "000660.KS": "Technology"      # SK하이닉스
+  "035420.KS": "Communication"   # NAVER
+  "035720.KS": "Communication"   # 카카오
+  "005380.KS": "Consumer Cyclical" # 현대차
+  "051910.KS": "Basic Materials"   # LG화학
+  "006400.KS": "Technology"        # 삼성SDI
+  "207940.KS": "Healthcare"        # 삼성바이오로직스
+  "068270.KS": "Healthcare"        # 셀트리온
+  "028260.KS": "Industrials"       # 삼성물산

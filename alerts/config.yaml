@@ -1,0 +1,32 @@
+# ── MA parameters ────────────────────────────────────────────────────────────
+defaults:
+  fast_ma: 20         # short-term moving average (days)
+  slow_ma: 60         # long-term moving average (days)
+  bb_window: 20       # Bollinger Band / BB midline window
+  volume_window: 20   # rolling average volume window
+  vix_threshold: 30   # VIX above this level → accumulate long-term holdings
+
+spy_config:           # S&P500 uses 50/200 MA per PRD
+  fast_ma: 50
+  slow_ma: 200
+
+# ── Tickers to monitor ───────────────────────────────────────────────────────
+# Edit these lists freely — no Python code changes needed.
+tickers:
+  long_term:          # 50% 쌀농사 bucket (macro/fundamental, 1-5yr)
+    - SPY             # S&P 500 ETF — uses spy_config (50/200 MA)
+    - BND             # Total Bond Market ETF
+    - VYM             # High Dividend Yield ETF
+    - SCHD            # Dividend ETF
+
+  medium_term:        # 30% 장미농사 bucket (5-10 small/mid cap, 1yr)
+    - AAPL
+    - MSFT
+    - GOOGL
+    - NVDA
+    - AMZN
+    - META
+    - TSLA
+    - JPM
+    - V
+    - ORCL

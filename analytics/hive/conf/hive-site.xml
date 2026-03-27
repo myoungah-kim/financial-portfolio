@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<configuration>
+
+  <!-- Hive warehouse root on S3 -->
+  <property>
+    <name>hive.metastore.warehouse.dir</name>
+    <value>s3a://dw-portfolio-hive/warehouse/</value>
+  </property>
+
+  <!-- AWS credentials (injected via .env → docker env vars) -->
+  <property>
+    <name>fs.s3a.access.key</name>
+    <value>${env.AWS_ACCESS_KEY_ID}</value>
+  </property>
+  <property>
+    <name>fs.s3a.secret.key</name>
+    <value>${env.AWS_SECRET_ACCESS_KEY}</value>
+  </property>
+
+  <!-- Seoul region -->
+  <property>
+    <name>fs.s3a.endpoint.region</name>
+    <value>ap-northeast-2</value>
+  </property>
+  <property>
+    <name>fs.s3a.impl</name>
+    <value>org.apache.hadoop.fs.s3a.S3AFileSystem</value>
+  </property>
+  <property>
+    <name>fs.s3a.path.style.access</name>
+    <value>false</value>
+  </property>
+
+  <!-- Derby local metastore DB (persisted via Docker volume) -->
+  <property>
+    <name>javax.jdo.option.ConnectionURL</name>
+    <value>jdbc:derby:;databaseName=/tmp/metastore_db;create=true</value>
+  </property>
+  <property>
+    <name>javax.jdo.option.ConnectionDriverName</name>
+    <value>org.apache.derby.jdbc.EmbeddedDriver</value>
+  </property>
+
+</configuration>
