@@ -26,8 +26,9 @@ build/
 .idea/
 .vscode/
 
-# images
-.png
+# images (ignore loose PNGs but allow img/ folder)
+*.png
+!img/*.png
 
 # Runtime data / databases / logs
 data/*.db
